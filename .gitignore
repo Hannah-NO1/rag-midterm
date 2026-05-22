@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+vectorstore/
+data/uploads/*
+data/crawled/*
+!.gitkeep

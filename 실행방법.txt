@@ -1,0 +1,9 @@
+1. 압축 해제
+2. 터미널에서 프로젝트 폴더로 이동
+3. pip install -r requirements.txt
+4. OPENAI_API_KEY 설정
+   - 로컬: 환경변수 OPENAI_API_KEY 등록
+   - Streamlit Cloud: Secrets에 OPENAI_API_KEY 등록
+5. streamlit run app.py
+
+Streamlit Cloud 배포 시 Main file path는 app.py로 설정합니다.

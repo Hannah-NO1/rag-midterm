@@ -1,0 +1,11 @@
+app:
+  title: "멀티모달 RAG 챗봇"
+rag:
+  chunk_size: 900
+  chunk_overlap: 150
+  retrieval_k: 4
+models:
+  chat: "gpt-4o-mini"
+  vision: "gpt-4o-mini"
+  stt: "whisper-1"
+  embedding: "text-embedding-3-small"
