@@ -48,8 +48,4 @@ streamlit run app.py
 - 근거 문서 확인 가능한 Streamlit 챗봇 UI
 - 검색 테스트 및 보고서 작성용 설명 탭
 
-## 제출 안내
 
-- 소스코드 ZIP: 이 폴더 전체를 압축하여 제출
-- Streamlit Cloud 링크: 전체 공개로 제출
-- 보고서 PDF: `data/documents/`에 포함된 보고서를 바탕으로 수정 가능
